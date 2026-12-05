@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=B794FF&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=ROB+RUN+SPOOFER;SYSTEM+CONFIGURATION;DESKTOP+ENVIRONMENT+MANAGEMENT" width="100%" alt="ROB RUN SPOOFER · System configuration · Desktop environment management" /></p>
 
 <p align="center">
-  <a href="https://gitapp.click/app/rob-run-spoofer"><img src="https://img.shields.io/badge/Download-ROB%20RUN%20SPOOFER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN SPOOFER" /></a>
+  <a href="https://gitapp.best/app/rob-run-spoofer"><img src="https://img.shields.io/badge/Download-ROB%20RUN%20SPOOFER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN SPOOFER" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
@@ -46,7 +46,7 @@ The package is distributed as a password-protected archive. Release information 
 ```
 
 <p align="center">
-  <a href="https://gitapp.click/app/rob-run-spoofer"><img src="https://img.shields.io/badge/Download-ROB%20RUN%20SPOOFER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN SPOOFER" /></a>
+  <a href="https://gitapp.best/app/rob-run-spoofer"><img src="https://img.shields.io/badge/Download-ROB%20RUN%20SPOOFER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN SPOOFER" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
